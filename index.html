@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tataring Catering - Citarasa Tradisi Terbaik</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar py-2 d-none d-lg-block">
+        <div class="container d-flex justify-content-between text-white">
+            <div>
+                <i class="fas fa-map-marker-alt me-2"></i> Jl. Mawar Indah No. 88, Tangerang
+                <span class="mx-3">|</span>
+                <i class="fas fa-envelope me-2"></i> info@tataringcatering.com
+            </div>
+            <div>
+                <i class="fas fa-phone me-2"></i> 0812-3456-7890
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="#">TATARING <span class="text-dark">CATERING</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#paket">Paket Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+                <a href="#paket" class="btn btn-danger ms-3 rounded-pill px-4">Pesan Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background-image: url('https://source.unsplash.com/1600x900/?catering,food');">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center h-100">
+                        <h1 class="display-4 fw-bold animate__animated animate__fadeInDown">Selamat Datang di Tataring Catering</h1>
+                        <p class="lead animate__animated animate__fadeInUp">Menyajikan Citarasa Autentik untuk Momen Spesial Anda</p>
+                    </div>
+                    <div class="overlay"></div>
+                </div>
+                <div class="carousel-item" style="background-image: url('https://source.unsplash.com/1600x900/?buffet,party');">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center h-100">
+                        <h1 class="display-4 fw-bold">Bahan Segar & Berkualitas</h1>
+                        <p class="lead">Tanpa Pengawet, Diolah oleh Koki Berpengalaman</p>
+                    </div>
+                    <div class="overlay"></div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h5 class="text-danger fw-bold">LAYANAN KAMI</h5>
+                <h2 class="fw-bold">Solusi Katering Terlengkap</h2>
+                <div class="line-decor mx-auto mt-3"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 service-card">
+                        <div class="icon-box mb-3 text-danger"><i class="fas fa-glass-cheers fa-3x"></i></div>
+                        <h5 class="fw-bold">Pesta Pernikahan</h5>
+                        <p class="text-muted small">Hidangan prasmanan elegan untuk hari bahagia Anda.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 service-card">
+                        <div class="icon-box mb-3 text-danger"><i class="fas fa-briefcase fa-3x"></i></div>
+                        <h5 class="fw-bold">Acara Korporat</h5>
+                        <p class="text-muted small">Nasi box dan snack box premium untuk rapat kantor.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 service-card">
+                        <div class="icon-box mb-3 text-danger"><i class="fas fa-church fa-3x"></i></div>
+                        <h5 class="fw-bold">Kegiatan Keagamaan</h5>
+                        <p class="text-muted small">Layanan khusus untuk syukuran, baptis, dan hari raya.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 service-card">
+                        <div class="icon-box mb-3 text-danger"><i class="fas fa-truck fa-3x"></i></div>
+                        <h5 class="fw-bold">Harian / Rantangan</h5>
+                        <p class="text-muted small">Menu rumahan sehat diantar langsung ke rumah.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="paket" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h5 class="text-danger fw-bold">PILIHAN PAKET</h5>
+                <h2 class="fw-bold">Menu Favorit Pelanggan</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card border-0 shadow h-100 overflow-hidden">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-5">
+                                <img src="https://source.unsplash.com/400x400/?indonesian-food" class="img-fluid h-100 object-fit-cover" alt="Paket Pesta">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column justify-content-center h-100">
+                                    <h4 class="card-title fw-bold">Paket Pesta Besar</h4>
+                                    <p class="card-text text-muted">Mulai dari Rp 45.000 / porsi</p>
+                                    <ul class="list-unstyled small mb-4">
+                                        <li><i class="fas fa-check text-success me-2"></i>Nasi Putih / Goreng</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>3 Pilihan Lauk Utama</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Buah & Kerupuk</li>
+                                    </ul>
+                                    <a href="#" class="btn btn-outline-danger">Lihat Detail</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card border-0 shadow h-100 overflow-hidden">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-5">
+                                <img src="https://source.unsplash.com/400x400/?lunchbox" class="img-fluid h-100 object-fit-cover" alt="Nasi Box">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column justify-content-center h-100">
+                                    <h4 class="card-title fw-bold">Paket Nasi Box</h4>
+                                    <p class="card-text text-muted">Mulai dari Rp 25.000 / box</p>
+                                    <ul class="list-unstyled small mb-4">
+                                        <li><i class="fas fa-check text-success me-2"></i>Kemasan Higienis</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Lauk, Sayur, Sambal</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Air Mineral</li>
+                                    </ul>
+                                    <a href="#" class="btn btn-outline-danger">Lihat Detail</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Galeri Hidangan</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4 col-6">
+                    <img src="https://source.unsplash.com/600x400/?meat" class="img-fluid rounded shadow-sm hover-zoom" alt="Galeri 1">
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="https://source.unsplash.com/600x400/?vegetable" class="img-fluid rounded shadow-sm hover-zoom" alt="Galeri 2">
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="https://source.unsplash.com/600x400/?fish" class="img-fluid rounded shadow-sm hover-zoom" alt="Galeri 3">
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="https://source.unsplash.com/600x400/?chicken" class="img-fluid rounded shadow-sm hover-zoom" alt="Galeri 4">
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="https://source.unsplash.com/600x400/?dessert" class="img-fluid rounded shadow-sm hover-zoom" alt="Galeri 5">
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="https://source.unsplash.com/600x400/?drink" class="img-fluid rounded shadow-sm hover-zoom" alt="Galeri 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak" class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold text-danger mb-3">TATARING CATERING</h4>
+                    <p class="small text-white-50">Kami berdedikasi menyajikan hidangan lezat dengan bahan berkualitas tinggi untuk setiap momen berharga Anda.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Hubungi Kami</h5>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Jl. Mawar Indah No. 88, Tangerang</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> 0812-3456-7890</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> info@tataringcatering.com</li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Ikuti Kami</h5>
+                    <div class="d-flex">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center small text-white-50">
+                &copy; 2024 Tataring Catering. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6281234567890" class="float-wa" target="_blank">
+        <i class="fab fa-whatsapp my-float"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
